@@ -1,0 +1,12 @@
+{
+  "name": "service-request-queue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fictional public-service request queue for a Copilot demonstration. No real data.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/show.mjs"
+  }
+}
