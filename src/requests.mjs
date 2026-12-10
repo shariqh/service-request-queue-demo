@@ -6,8 +6,9 @@ export const requests = [
 ];
 
 export function listRequests(rows, status) {
-  if (status === "OPEN") {
-    return rows.filter(row => row.status === "OPEN");
+  if (status === undefined) return rows.slice();
+  if (status !== "OPEN") {
+    throw new RangeError(`Unsupported status filter: ${status}. Expected OPEN or no filter.`);
   }
-  return rows.slice();
+  return rows.filter(row => row.status === status);
 }
