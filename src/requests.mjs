@@ -5,6 +5,9 @@ export const requests = [
   { id: "R-03", title: "Blocked drain", status: "OPEN" },
 ];
 
-export function listRequests(rows) {
+export function listRequests(rows, status) {
+  if (status === "OPEN") {
+    return rows.filter(row => row.status === "OPEN");
+  }
   return rows.slice();
 }
